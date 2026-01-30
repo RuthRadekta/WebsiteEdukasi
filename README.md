@@ -38,4 +38,5 @@ Proyek ini telah selesai dan dapat dikembangkan lebih lanjut.
 - Ekspor data ke sql (db_jepang)
 - Simpan proyek di xampp/htdocs/
 - Akses di http://localhost/name_folder/index.php
+- Login admin: admin123
 
